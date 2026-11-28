@@ -1,5 +1,54 @@
 [
   {
+    "id": "darkoelite-graphite-owl-20261122",
+    "name": "Graphite Owl",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-owl-1440x3200.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-owl-1440x3200-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-graphite-manta-20261122",
+    "name": "Graphite Manta",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-manta-1440x3200.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-manta-1440x3200-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-graphite-greek-warrior-20261122",
+    "name": "Graphite Greek Warrior",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-greek-warrior-1440x3200.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-greek-warrior-1440x3200-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-graphite-astronaut-20261122",
+    "name": "Graphite Astronaut",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-astronaut-1440x3200.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-astronaut-1440x3200-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-new-teal-orbit",
+    "name": "Teal Orbit",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/teal-orbit.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/teal-orbit-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-new-charcoal-panther",
+    "name": "Charcoal Panther",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/charcoal-panther.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/charcoal-panther-thumb.jpg"
+  },
+  {
+    "id": "darkoelite-new-ember-landscape",
+    "name": "Ember Landscape",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/ember-landscape.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/ember-landscape-thumb.jpg"
+  },
+  {
     "id": "darkoelite-elite-sculpted-shadow-graphite",
     "name": "Elite",
     "author": "George Kaipalexis",
