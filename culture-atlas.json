@@ -1,0 +1,87 @@
+[
+  {
+    "id": "01-attic-pottery",
+    "title": "Attic Pottery",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/01-attic-pottery.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/01-attic-pottery.png"
+  },
+  {
+    "id": "02-cycladic-olive",
+    "title": "Cycladic Olive",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/02-cycladic-olive.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/02-cycladic-olive.png"
+  },
+  {
+    "id": "03-japanese-vermilion",
+    "title": "Japanese Vermilion",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/03-japanese-vermilion.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/03-japanese-vermilion.png"
+  },
+  {
+    "id": "04-olive-branch",
+    "title": "Olive Branch",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/04-olive-branch.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/04-olive-branch.png"
+  },
+  {
+    "id": "05-minoan-octopus",
+    "title": "Minoan Octopus",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/05-minoan-octopus.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/05-minoan-octopus.png"
+  },
+  {
+    "id": "06-aegean-sail",
+    "title": "Aegean Sail",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/06-aegean-sail.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/06-aegean-sail.png"
+  },
+  {
+    "id": "07-golden-bees",
+    "title": "Golden Bees",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/07-golden-bees.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/07-golden-bees.png"
+  },
+  {
+    "id": "08-greek-mosaic",
+    "title": "Greek Mosaic",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/08-greek-mosaic.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/08-greek-mosaic.png"
+  },
+  {
+    "id": "09-moroccan-zellige",
+    "title": "Moroccan Zellige",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/09-moroccan-zellige.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/09-moroccan-zellige.png"
+  },
+  {
+    "id": "10-egyptian-lotus",
+    "title": "Egyptian Lotus",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/10-egyptian-lotus.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/10-egyptian-lotus.png"
+  },
+  {
+    "id": "11-aegean-cobalt",
+    "title": "Aegean Cobalt",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/11-aegean-cobalt.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/11-aegean-cobalt.png"
+  },
+  {
+    "id": "12-cycladic-lapis",
+    "title": "Cycladic Lapis",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/12-cycladic-lapis.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/12-cycladic-lapis.png"
+  },
+  {
+    "id": "13-minoan-azure",
+    "title": "Minoan Azure",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/13-minoan-azure.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/13-minoan-azure.png"
+  },
+  {
+    "id": "14-chinese-porcelain",
+    "title": "Chinese Porcelain",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/14-chinese-porcelain.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/culture-atlas/14-chinese-porcelain.png"
+  }
+]
+
