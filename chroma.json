@@ -1,5 +1,37 @@
 [
   {
+    "id": "chroma-dark-graphite-owl-v1",
+    "name": "Graphite Owl",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/graphite-owl-full-efd751887a6faacb.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/graphite-owl-thumb-b917b353f01f3026.jpg",
+    "collections": "Chroma Dark Collection"
+  },
+  {
+    "id": "chroma-dark-burgundy-phoenix-v1",
+    "name": "Burgundy Phoenix",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/burgundy-phoenix-full-9b1fc397d7505730.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/burgundy-phoenix-thumb-4ca80d3e12786f91.jpg",
+    "collections": "Chroma Dark Collection"
+  },
+  {
+    "id": "chroma-dark-forest-bonsai-v1",
+    "name": "Forest Bonsai",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/forest-bonsai-full-ab660bc996f88620.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/forest-bonsai-thumb-a294219c691dfc6f.jpg",
+    "collections": "Chroma Dark Collection"
+  },
+  {
+    "id": "chroma-dark-plum-butterfly-v1",
+    "name": "Plum Butterfly",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/plum-butterfly-full-3483bc574718dc54.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/plum-butterfly-thumb-53f41928048f7abb.jpg",
+    "collections": "Chroma Dark Collection"
+  },
+  {
     "id": "chroma-pastel-chameleon-v1",
     "name": "Pastel Chameleon",
     "author": "Phunktastic Designs",
