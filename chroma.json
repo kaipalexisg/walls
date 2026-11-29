@@ -32,6 +32,38 @@
     "collections": "Chroma Dark Collection"
   },
   {
+    "id": "chroma-new-midnight-glass",
+    "name": "Midnight Glass",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/midnight-glass-full-6c82b94e4afd626a.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/midnight-glass-thumb-1e6a2b5be0bd0ed4.jpg",
+    "collections": "Chroma Originals"
+  },
+  {
+    "id": "chroma-new-prismatic-landscape",
+    "name": "Prismatic Landscape",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/prismatic-landscape-full-f81f621ba2ae69b8.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/prismatic-landscape-thumb-218bd6447d707d6d.jpg",
+    "collections": "Chroma Originals"
+  },
+  {
+    "id": "chroma-new-neon-botanical",
+    "name": "Neon Botanical",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/neon-botanical-full-4fb468fd1fba1c64.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/neon-botanical-thumb-82d7b77694229be1.jpg",
+    "collections": "Chroma Originals"
+  },
+  {
+    "id": "chroma-new-chromatic-character",
+    "name": "Chromatic Character",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/chromatic-character-full-855f1e469db71dc5.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/chroma-originals/chromatic-character-thumb-2c998a12ed13f45a.jpg",
+    "collections": "Chroma Originals"
+  },
+  {
     "id": "chroma-pastel-chameleon-v1",
     "name": "Pastel Chameleon",
     "author": "Phunktastic Designs",
@@ -264,3 +296,4 @@
     "collections": "3D Plastic Collection"
   }
 ]
+
