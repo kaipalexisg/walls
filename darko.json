@@ -1,42 +1,32 @@
 [
   {
-    "id": "darko-original-01-ember-sentinel",
-    "name": "Ember Sentinel",
-    "author": "Phunktastic",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/01-ember-sentinel.jpg",
-    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/01-ember-sentinel-preview.jpg",
+    "id": "darko-01-graphite-helmet",
+    "name": "Graphite Sentinel",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/01-graphite-helmet-5f28203c83a5.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/01-graphite-helmet-5f28203c83a5.png",
     "collections": [
-      "Darko Originals"
+      "Darko Graphite"
     ]
   },
   {
-    "id": "darko-original-02-amber-koi",
-    "name": "Amber Koi",
-    "author": "Phunktastic",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/02-amber-koi.jpg",
-    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/02-amber-koi-preview.jpg",
+    "id": "darko-02-graphite-panther",
+    "name": "Graphite Panther",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/02-graphite-panther-632d4dbeddd1.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/02-graphite-panther-632d4dbeddd1.png",
     "collections": [
-      "Darko Originals"
+      "Darko Graphite"
     ]
   },
   {
-    "id": "darko-original-03-midnight-harbor",
-    "name": "Midnight Harbor",
-    "author": "Phunktastic",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/03-midnight-harbor.jpg",
-    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/03-midnight-harbor-preview.jpg",
+    "id": "darko-03-graphite-flow",
+    "name": "Graphite Flow",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/03-graphite-flow-76736586423f.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-graphite/03-graphite-flow-76736586423f.png",
     "collections": [
-      "Darko Originals"
-    ]
-  },
-  {
-    "id": "darko-original-04-red-shift",
-    "name": "Red Shift",
-    "author": "Phunktastic",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/04-red-shift.jpg",
-    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darko-originals/04-red-shift-preview.jpg",
-    "collections": [
-      "Darko Originals"
+      "Darko Graphite"
     ]
   },
   {
@@ -1579,4 +1569,3 @@
     "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/master/Wall_Jeff4_small.png?v=darko-portrait-2"
   }
 ]
-
