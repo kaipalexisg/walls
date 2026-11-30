@@ -1,5 +1,38 @@
 [
   {
+    "id": "darko-classic-charcoal-shelf",
+    "name": "Graphite Sentinel",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/classic-charcoal-shelf-235136c11f19.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/classic-charcoal-shelf-235136c11f19.png",
+    "collections": [
+      "Darko Graphite"
+    ],
+    "title": "Classic Charcoal Shelf"
+  },
+  {
+    "id": "darko-graphite-floating-ledge",
+    "name": "Graphite Sentinel",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/graphite-floating-ledge-134e4ddec12a.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/graphite-floating-ledge-134e4ddec12a.png",
+    "collections": [
+      "Darko Graphite"
+    ],
+    "title": "Graphite Floating Ledge"
+  },
+  {
+    "id": "darko-graphite-recessed-line",
+    "name": "Graphite Sentinel",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/graphite-recessed-line-f1891a413191.png",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/darko-graphite/graphite-recessed-line-f1891a413191.png",
+    "collections": [
+      "Darko Graphite"
+    ],
+    "title": "Graphite Recessed Line"
+  },
+  {
     "id": "darko-01-graphite-helmet",
     "name": "Graphite Sentinel",
     "author": "PhunktasticDesigns",
