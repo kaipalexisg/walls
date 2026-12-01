@@ -1,0 +1,46 @@
+[
+  {
+    "id": "mineralis_fox",
+    "title": "Sandstone Fox",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_fox.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_fox_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_fox.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_fox_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_owl",
+    "title": "Sage Owl",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_owl.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_owl_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_owl.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_owl_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_helmet",
+    "title": "Mineral Warrior",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_helmet.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_helmet_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_helmet.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_helmet_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_sandstone_light",
+    "title": "Ivory Dunes",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sandstone_light.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sandstone_light_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sandstone_light.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sandstone_light_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  }
+]
