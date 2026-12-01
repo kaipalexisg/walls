@@ -1,5 +1,60 @@
 [
   {
+    "id": "mineralis_charcoal_panther",
+    "title": "Charcoal Panther",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_panther.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_panther_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_panther.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_panther_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_charcoal_dragon",
+    "title": "Charcoal Dragon",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_dragon.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_dragon_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_dragon.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_dragon_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_charcoal_stag",
+    "title": "Charcoal Stag",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_stag.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_stag_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_stag.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_charcoal_stag_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_warm_grey_astronaut",
+    "title": "Moonstone Astronaut",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_warm_grey_astronaut.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_warm_grey_astronaut_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_warm_grey_astronaut.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_warm_grey_astronaut_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_terracotta_stone_arch",
+    "title": "Terracotta Arch",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_stone_arch.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_stone_arch_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_stone_arch.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_stone_arch_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
     "id": "mineralis_sage_hare",
     "title": "Sage Hare",
     "author": "Phunktastic Designs",
