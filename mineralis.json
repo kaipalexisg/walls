@@ -1,5 +1,60 @@
 [
   {
+    "id": "mineralis_sage_hare",
+    "title": "Sage Hare",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sage_hare.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sage_hare_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sage_hare.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_sage_hare_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_terracotta_ram",
+    "title": "Terracotta Ram",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_ram.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_ram_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_ram.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_terracotta_ram_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_slate_turtle",
+    "title": "Slate Turtle",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_slate_turtle.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_slate_turtle_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_slate_turtle.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_slate_turtle_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_ochre_swallow",
+    "title": "Ochre Swallow",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ochre_swallow.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ochre_swallow_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ochre_swallow.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ochre_swallow_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
+    "id": "mineralis_ivory_bonsai",
+    "title": "Ivory Bonsai",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ivory_bonsai.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ivory_bonsai_thumb.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ivory_bonsai.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/refs/heads/main/mineralis/mineralis_ivory_bonsai_thumb.jpg",
+    "width": 1440,
+    "height": 3200
+  },
+  {
     "id": "mineralis_fox",
     "title": "Sandstone Fox",
     "author": "Phunktastic Designs",
