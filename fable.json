@@ -38,5 +38,25 @@
     "collections": [
       "Fable"
     ]
+  },
+  {
+    "id": "fable-violet-observatory",
+    "name": "Violet Observatory",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-a7eeb7417d.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-a7eeb7417d-thumb.jpg",
+    "collections": [
+      "Fable"
+    ]
+  },
+  {
+    "id": "fable-plum-library",
+    "name": "Plum Library",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-f5cef9c157.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-f5cef9c157-thumb.jpg",
+    "collections": [
+      "Fable"
+    ]
   }
 ]
