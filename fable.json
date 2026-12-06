@@ -98,5 +98,25 @@
     ],
     "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/paper-cottage-6145749c38.jpg",
     "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/paper-cottage-6145749c38-thumb.jpg"
+  },
+  {
+    "id": "fable-fern-greenhouse",
+    "name": "Fern Greenhouse",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-4adcfc61bc.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-4adcfc61bc-thumb.jpg"
+  },
+  {
+    "id": "fable-olive-storymill",
+    "name": "Olive Storymill",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-c3f1a7c3bf.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-c3f1a7c3bf-thumb.jpg"
   }
 ]
