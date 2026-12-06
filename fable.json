@@ -78,5 +78,25 @@
     ],
     "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998.jpg",
     "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998-thumb.jpg"
+  },
+  {
+    "id": "fable-graphite-garden-gate",
+    "name": "Graphite Garden Gate",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-5ce24593fe.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-5ce24593fe-thumb.jpg"
+  },
+  {
+    "id": "fable-paper-cottage",
+    "name": "Paper Cottage",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/paper-cottage-6145749c38.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/paper-cottage-6145749c38-thumb.jpg"
   }
 ]
