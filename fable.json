@@ -58,5 +58,25 @@
     "collections": [
       "Fable"
     ]
+  },
+  {
+    "id": "fable-petrol-paper-bridge",
+    "name": "Stillwater Bridge",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-a21b9f7164.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-a21b9f7164-thumb.jpg"
+  },
+  {
+    "id": "fable-copper-window",
+    "name": "Copper Window",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998-thumb.jpg"
   }
 ]
