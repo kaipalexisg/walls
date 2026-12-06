@@ -43,8 +43,8 @@
     "id": "fable-violet-observatory",
     "name": "Violet Observatory",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-50836410fe.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-50836410fe-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-79677e0db8.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/violet-observatory-79677e0db8-thumb.jpg",
     "collections": [
       "Fable"
     ]
@@ -53,8 +53,8 @@
     "id": "fable-plum-library",
     "name": "Plum Library",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-8e621f8e8a.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-8e621f8e8a-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-18a339315c.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/plum-library-18a339315c-thumb.jpg",
     "collections": [
       "Fable"
     ]
@@ -66,8 +66,8 @@
     "collections": [
       "Fable"
     ],
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-a21b9f7164.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-a21b9f7164-thumb.jpg"
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-40b79da03f.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/petrol-paper-bridge-40b79da03f-thumb.jpg"
   },
   {
     "id": "fable-copper-window",
@@ -76,8 +76,8 @@
     "collections": [
       "Fable"
     ],
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-fd67adb998-thumb.jpg"
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-24592fff34.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/copper-window-24592fff34-thumb.jpg"
   },
   {
     "id": "fable-graphite-garden-gate",
@@ -86,8 +86,8 @@
     "collections": [
       "Fable"
     ],
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-5ce24593fe.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-5ce24593fe-thumb.jpg"
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-182660ca24.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/graphite-garden-gate-182660ca24-thumb.jpg"
   },
   {
     "id": "fable-paper-cottage",
@@ -106,8 +106,8 @@
     "collections": [
       "Fable"
     ],
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-4adcfc61bc.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-4adcfc61bc-thumb.jpg"
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-245a2bc07b.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/fern-greenhouse-245a2bc07b-thumb.jpg"
   },
   {
     "id": "fable-olive-storymill",
@@ -116,7 +116,27 @@
     "collections": [
       "Fable"
     ],
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-c3f1a7c3bf.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-c3f1a7c3bf-thumb.jpg"
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-b8fb3c74b7.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/olive-storymill-b8fb3c74b7-thumb.jpg"
+  },
+  {
+    "id": "fable-midnight-tea-house",
+    "name": "Midnight Teahouse",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/midnight-tea-house-d2ac6b2ec4.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/midnight-tea-house-d2ac6b2ec4-thumb.jpg"
+  },
+  {
+    "id": "fable-midnight-paper-sail",
+    "name": "Midnight Paper Sail",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Fable"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/midnight-paper-sail-b18140c808.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/fable/midnight-paper-sail-b18140c808-thumb.jpg"
   }
 ]
