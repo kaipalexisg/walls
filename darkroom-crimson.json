@@ -1,10 +1,30 @@
 [
   {
+    "id": "darkroom-crimson-crimson-falcon",
+    "name": "Crimson Falcon",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Darkroom Crimson"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-falcon-fa82270107.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-falcon-fa82270107-thumb.jpg"
+  },
+  {
+    "id": "darkroom-crimson-graphite-orbit",
+    "name": "Graphite Orbit",
+    "author": "Phunktastic Designs",
+    "collections": [
+      "Darkroom Crimson"
+    ],
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/graphite-orbit-cdeb3fcd69.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/graphite-orbit-cdeb3fcd69-thumb.jpg"
+  },
+  {
     "id": "darkroom-crimson-charcoal-contact",
     "name": "Charcoal Contact",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/charcoal-contact-fde260cc96.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/charcoal-contact-fde260cc96-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/charcoal-contact-e89d564b3a.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/charcoal-contact-e89d564b3a-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -13,8 +33,8 @@
     "id": "darkroom-crimson-safelight",
     "name": "Safelight",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/safelight-01ab2abd44.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/safelight-01ab2abd44-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/safelight-752f8a68dc.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/safelight-752f8a68dc-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -23,8 +43,8 @@
     "id": "darkroom-crimson-crimson-ridge",
     "name": "Crimson Ridge",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-ridge-510b56dff0.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-ridge-510b56dff0-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-ridge-e62355037d.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-ridge-e62355037d-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -33,8 +53,8 @@
     "id": "darkroom-crimson-silver-reel",
     "name": "Silver Reel",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/silver-reel-f0c8c2e00d.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/silver-reel-f0c8c2e00d-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/silver-reel-67dfed9ca2.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/silver-reel-67dfed9ca2-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -43,8 +63,8 @@
     "id": "darkroom-crimson-red-threshold",
     "name": "Red Threshold",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/red-threshold-bf116f566e.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/red-threshold-bf116f566e-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/red-threshold-01bb99685a.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/red-threshold-01bb99685a-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -53,8 +73,8 @@
     "id": "darkroom-crimson-optical-section",
     "name": "Optical Section",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/optical-section-f5318c5aaa.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/optical-section-f5318c5aaa-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/optical-section-dbb8684486.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/optical-section-dbb8684486-thumb.jpg",
     "collections": [
       "Darkroom Crimson"
     ]
@@ -63,8 +83,38 @@
     "id": "darkroom-crimson-crimson-signal",
     "name": "Crimson Signal",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-signal-68b119b8af.png",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-signal-68b119b8af-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-signal-840e205cbe.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkroom-crimson/crimson-signal-840e205cbe-thumb.jpg",
+    "collections": [
+      "Darkroom Crimson"
+    ]
+  },
+  {
+    "id": "darkroom-crimson-charcoal-panther",
+    "name": "Charcoal Panther",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/charcoal-panther.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/charcoal-panther.png",
+    "collections": [
+      "Darkroom Crimson"
+    ]
+  },
+  {
+    "id": "darkroom-crimson-ember-scorpion",
+    "name": "Ember Scorpion",
+    "author": "George Kaipalexis",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-originals/ember-scorpion-v2.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-originals/ember-scorpion-v2.jpg",
+    "collections": [
+      "Darkroom Crimson"
+    ]
+  },
+  {
+    "id": "darkroom-crimson-graphite-astronaut",
+    "name": "Graphite Astronaut",
+    "author": "PhunktasticDesigns",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-astronaut-1440x3200.png",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/darkoelite-graphite/graphite-astronaut-1440x3200.png",
     "collections": [
       "Darkroom Crimson"
     ]
