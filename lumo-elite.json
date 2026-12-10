@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lighthouse",
+    "title": "Midnight Lighthouse",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/lighthouse-f2ac5c8ee269.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/lighthouse-thumb-abf2580e341c.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
+    "id": "observatory",
+    "title": "Violet Observatory",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/observatory-f66d213bf94f.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/observatory-thumb-0abcf40abd64.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
+    "id": "balloon",
+    "title": "Amber Flight",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/balloon-8311b5937609.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/balloon-thumb-9d8c624a3b2e.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
+    "id": "pearl-scooter",
+    "title": "Pearl Scooter",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/pearl-scooter-f27f82fa3410.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/pearl-scooter-thumb-b8fa23d2751c.jpg",
+    "width": 898,
+    "height": 1751
+  },
+  {
+    "id": "sage-crane",
+    "title": "Sage Crane",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/sage-crane-da3589210f68.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/sage-crane-thumb-6d05aab1138c.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
+    "id": "lilac-piano",
+    "title": "Lilac Piano",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/lilac-piano-f55f0f0fc986.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/lilac-piano-thumb-c60edcdf3e80.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
+    "id": "midnight-jellyfish",
+    "title": "Midnight Jellyfish",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/midnight-jellyfish-1cf740d324f4.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/midnight-jellyfish-thumb-6b3d0fda8950.jpg",
+    "width": 880,
+    "height": 1787
+  },
+  {
+    "id": "obsidian-tram",
+    "title": "Obsidian Tram",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/obsidian-tram-221768a31e59.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/lumo-elite/obsidian-tram-thumb-af7cfec8fda1.jpg",
+    "width": 852,
+    "height": 1846
+  }
+]
