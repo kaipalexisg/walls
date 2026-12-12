@@ -30,5 +30,53 @@
     "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/soft-sand-full-9ec2f69802f8f79a.jpg",
     "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/soft-sand-full-9ec2f69802f8f79a.jpg",
     "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/soft-sand-preview-770bee24b970a022.jpg"
+  },
+  {
+    "id": "spectrum-pd-midnight-radio",
+    "title": "Midnight Radio",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/midnight-radio-full-19cf3900c19dbbd6.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/midnight-radio-full-19cf3900c19dbbd6.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/midnight-radio-preview-4ce1d147cd17595f.png"
+  },
+  {
+    "id": "spectrum-pd-tidepool",
+    "title": "Tidepool",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tidepool-full-261cb0940c81ea8b.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tidepool-full-261cb0940c81ea8b.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tidepool-preview-70e1a62ebafaa921.png"
+  },
+  {
+    "id": "spectrum-pd-arcade-night",
+    "title": "Arcade Night",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/arcade-night-full-2ecc7dfbaf48187c.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/arcade-night-full-2ecc7dfbaf48187c.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/arcade-night-preview-e62460496abe28b9.png"
+  },
+  {
+    "id": "spectrum-pd-tulip-pop",
+    "title": "Tulip Pop",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tulip-pop-full-6601cb3de548a2cd.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tulip-pop-full-6601cb3de548a2cd.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/tulip-pop-preview-883001b02f5e1973.png"
+  },
+  {
+    "id": "spectrum-pd-cloud-drift",
+    "title": "Cloud Drift",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/cloud-drift-full-282f5b8fe0d8dae3.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/cloud-drift-full-282f5b8fe0d8dae3.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/cloud-drift-preview-2f27348482ecf8a4.png"
+  },
+  {
+    "id": "spectrum-pd-apricot-ride",
+    "title": "Apricot Ride",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/apricot-ride-full-2f40fb53447d6684.png",
+    "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/apricot-ride-full-2f40fb53447d6684.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/spectrum-pd/apricot-ride-preview-7e6b1f10989e1be9.png"
   }
 ]
