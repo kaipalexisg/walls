@@ -1,5 +1,59 @@
 [
   {
+    "id": "emerald-lantern",
+    "title": "Emerald Lantern",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/emerald-lantern-49f201ab346d.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/emerald-lantern-thumb-8c4fa19cf893.jpg"
+  },
+  {
+    "id": "midnight-harbour",
+    "title": "Midnight Harbour",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/midnight-harbour-1fc211fb14c6.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/midnight-harbour-thumb-81ae8d83ddd1.jpg"
+  },
+  {
+    "id": "berry-post",
+    "title": "Berry Post",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/berry-post-affdc0338740.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/berry-post-thumb-22d9d94c2719.jpg"
+  },
+  {
+    "id": "frosted-carousel",
+    "title": "Frosted Carousel",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/frosted-carousel-dd5a636ff64d.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/frosted-carousel-thumb-86064a7cd096.jpg"
+  },
+  {
+    "id": "gingerbread-kisses",
+    "title": "Gingerbread Kisses",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/gingerbread-kisses-f35031375d85.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/gingerbread-kisses-thumb-0ffccddcaf40.jpg"
+  },
+  {
+    "id": "polar-express",
+    "title": "Polar Express",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/polar-express-54e6dd9f5897.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/polar-express-thumb-b0afc47d5715.jpg"
+  },
+  {
     "id": "snowman-wishes",
     "title": "Snowman Wishes",
     "author": "Phunktastic Designs",
