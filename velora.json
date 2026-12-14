@@ -1,0 +1,30 @@
+[
+  {
+    "id": "velora-night-nectar",
+    "title": "Night Nectar",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/night-nectar.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/thumbs/night-nectar.jpg"
+  },
+  {
+    "id": "velora-tidal-moon",
+    "title": "Tidal Moon",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/tidal-moon.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/thumbs/tidal-moon.jpg"
+  },
+  {
+    "id": "velora-sunset-pass",
+    "title": "Sunset Pass",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/sunset-pass.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/thumbs/sunset-pass.jpg"
+  },
+  {
+    "id": "velora-lotus-mist",
+    "title": "Lotus Mist",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/lotus-mist.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/velora/thumbs/lotus-mist.jpg"
+  }
+]
