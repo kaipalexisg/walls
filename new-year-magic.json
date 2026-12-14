@@ -1,5 +1,41 @@
 [
   {
+    "id": "fireside-snow",
+    "title": "Fireside Snow",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/fireside-snow-6afe6323b8d7.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/fireside-snow-thumb-efde9da1416f.jpg"
+  },
+  {
+    "id": "alpine-ride",
+    "title": "Alpine Ride",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/alpine-ride-9e8883f368b6.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/alpine-ride-thumb-290029118a5b.jpg"
+  },
+  {
+    "id": "midnight-market",
+    "title": "Midnight Market",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/midnight-market-ed507d9c909b.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/midnight-market-thumb-af4883cbe4c6.jpg"
+  },
+  {
+    "id": "winter-duet",
+    "title": "Winter Duet",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/winter-duet-cabc7b197ab2.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/new-year-magic/winter-duet-thumb-741421b90e81.jpg"
+  },
+  {
     "id": "scarlet-drive",
     "title": "Scarlet Drive",
     "author": "Phunktastic Designs",
