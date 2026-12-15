@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dogue-midnight-pilot",
+    "title": "Midnight Pilot",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/midnight-pilot.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/thumbs/midnight-pilot.jpg"
+  },
+  {
+    "id": "dogue-forest-nap",
+    "title": "Forest Nap",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/forest-nap.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/thumbs/forest-nap.jpg"
+  },
+  {
+    "id": "dogue-studio-mischief",
+    "title": "Studio Mischief",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/studio-mischief.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/thumbs/studio-mischief.jpg"
+  },
+  {
+    "id": "dogue-seaside-scout",
+    "title": "Seaside Scout",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/seaside-scout.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/dogue/thumbs/seaside-scout.jpg"
+  }
+]
