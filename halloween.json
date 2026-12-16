@@ -1,5 +1,53 @@
 [
   {
+    "id": "halloween-moonlit-perch",
+    "title": "Moonlit Perch",
+    "name": "Moonlit Perch",
+    "author": "PHUNKTASTIC",
+    "category": "Halloween Originals",
+    "collections": "featured,halloween",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-moonlit-perch-full-c8e1eb8ede3fa3ff.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-moonlit-perch-full-c8e1eb8ede3fa3ff.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-moonlit-perch-preview-e57ece0f787f0885.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-moonlit-perch-preview-e57ece0f787f0885.jpg"
+  },
+  {
+    "id": "halloween-lantern-ghost",
+    "title": "Lantern Ghost",
+    "name": "Lantern Ghost",
+    "author": "PHUNKTASTIC",
+    "category": "Halloween Originals",
+    "collections": "featured,halloween",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-lantern-ghost-full-27ee9a26acf7e673.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-lantern-ghost-full-27ee9a26acf7e673.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-lantern-ghost-preview-2e9e1f38f71ab9a1.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-lantern-ghost-preview-2e9e1f38f71ab9a1.jpg"
+  },
+  {
+    "id": "halloween-pumpkin-cottage",
+    "title": "Pumpkin Cottage",
+    "name": "Pumpkin Cottage",
+    "author": "PHUNKTASTIC",
+    "category": "Halloween Originals",
+    "collections": "featured,halloween",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-pumpkin-cottage-full-ea7f58a82e0da405.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-pumpkin-cottage-full-ea7f58a82e0da405.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-pumpkin-cottage-preview-f98a5c24ccc6085e.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-pumpkin-cottage-preview-f98a5c24ccc6085e.jpg"
+  },
+  {
+    "id": "halloween-raven-manor",
+    "title": "Raven Manor",
+    "name": "Raven Manor",
+    "author": "PHUNKTASTIC",
+    "category": "Halloween Originals",
+    "collections": "featured,halloween",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-raven-manor-full-4d553bccf1fd6d0b.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-raven-manor-full-4d553bccf1fd6d0b.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-raven-manor-preview-72903430a0ed51ae.jpg",
+    "thumbUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/halloween-originals/halloween-raven-manor-preview-72903430a0ed51ae.jpg"
+  },
+  {
     "id": "halloween-pumpkin-spell",
     "title": "Pumpkin Spell",
     "name": "Pumpkin Spell",
