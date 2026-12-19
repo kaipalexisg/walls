@@ -1,0 +1,38 @@
+[
+  {
+    "id": "blue-hour",
+    "title": "Blue Hour",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/blue-hour-21e31aa67177.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/blue-hour-thumb-a6800349e5a4.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "amethyst",
+    "title": "Amethyst",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/amethyst-1ab1af4c0c12.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/amethyst-thumb-45787705bd72.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "still-water",
+    "title": "Still Water",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/still-water-e80d587c65d6.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/still-water-thumb-3a099b37a8a3.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "amber-bloom",
+    "title": "Amber Bloom",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/amber-bloom-7b71fc217849.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/vitrea/amber-bloom-thumb-0b5b2a5466b3.jpg",
+    "width": 1440,
+    "height": 3120
+  }
+]
