@@ -1,5 +1,41 @@
 [
   {
+    "id": "turbo-red",
+    "title": "Turbo Red",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/turbo-red-28094e40f577.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/turbo-red-thumb-396529e9e64d.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "moon-base",
+    "title": "Moon Base",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/moon-base-39f422d87651.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/moon-base-thumb-5de796cc6840.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "emerald-falls",
+    "title": "Emerald Falls",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/emerald-falls-8d57710987bb.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/emerald-falls-thumb-85ecf3bb98fa.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "harbor-light",
+    "title": "Harbor Light",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/harbor-light-f2fe763c5f42.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/harbor-light-thumb-dfc805779d4b.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
     "id": "blueprint-orbit",
     "title": "Blueprint Orbit",
     "author": "Phunktastic Designs",
