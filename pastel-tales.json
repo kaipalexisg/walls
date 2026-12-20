@@ -1,0 +1,38 @@
+[
+  {
+    "id": "moonlit-pages",
+    "title": "Moonlit Pages",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/moonlit-pages-e3e61b167eea.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/moonlit-pages-thumb-5f7b97555803.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "sage-flight",
+    "title": "Sage Flight",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/sage-flight-af1403466ae1.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/sage-flight-thumb-ef382b744d22.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "peach-nap",
+    "title": "Peach Nap",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/peach-nap-6eaf6e0a9556.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/peach-nap-thumb-44df4b61cf54.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "quiet-harbor",
+    "title": "Quiet Harbor",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/quiet-harbor-8085295f43a1.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/quiet-harbor-thumb-e3eb4bc3441c.jpg",
+    "width": 1440,
+    "height": 3120
+  }
+]
