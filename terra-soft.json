@@ -1,0 +1,38 @@
+[
+  {
+    "id": "apricot-dunes",
+    "title": "Apricot Dunes",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/apricot-dunes-a3fb27aaabe0.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/apricot-dunes-thumb-4c4f5995d5e2.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "sage-valley",
+    "title": "Sage Valley",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/sage-valley-00bcf4718c3c.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/sage-valley-thumb-3107722f8888.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "peach-cove",
+    "title": "Peach Cove",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/peach-cove-f3ce63dc65a6.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/peach-cove-thumb-f7bb490b3a8b.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "honey-grove",
+    "title": "Honey Grove",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/honey-grove-abbba0fcb3d3.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/terra-soft/honey-grove-thumb-de01593eb9c9.jpg",
+    "width": 1440,
+    "height": 3120
+  }
+]
