@@ -1,5 +1,50 @@
 [
   {
+    "id": "sage-daisies",
+    "title": "Sage Daisies",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/sage-daisies-186de4b6339c.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/sage-daisies-thumb-c5511df7bc2a.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "peach-dreams",
+    "title": "Peach Dreams",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/peach-dreams-17c47665bad7.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/peach-dreams-thumb-4579ffe57046.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "vanilla-ride",
+    "title": "Vanilla Ride",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/vanilla-ride-97295aa0843b.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/vanilla-ride-thumb-97747ffc4074.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "blue-skies",
+    "title": "Blue Skies",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/blue-skies-bade5fa12de6.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/blue-skies-thumb-4c278dddcd60.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "honey-bloom",
+    "title": "Honey Bloom",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/honey-bloom-8554cfcd442a.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/honey-bloom-thumb-34b5ff56bd17.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
     "id": "moonlit-pages",
     "title": "Moonlit Pages",
     "author": "Phunktastic Designs",
