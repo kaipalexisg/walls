@@ -1,0 +1,44 @@
+{
+  "wallpapers": [
+    {
+      "id": "high-voltage-01",
+      "title": "Redline",
+      "author": "Phunktastic Designs",
+      "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-01-thumb.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-01.png",
+      "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-01.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "id": "high-voltage-02",
+      "title": "Power Chord",
+      "author": "Phunktastic Designs",
+      "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-02-thumb.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-02.png",
+      "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-02.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "id": "high-voltage-03",
+      "title": "After Hours",
+      "author": "Phunktastic Designs",
+      "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-03-thumb.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-03.png",
+      "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-03.png",
+      "width": 1440,
+      "height": 3120
+    },
+    {
+      "id": "high-voltage-04",
+      "title": "Final Encore",
+      "author": "Phunktastic Designs",
+      "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-04-thumb.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-04.png",
+      "fullResolutionUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/high-voltage/high-voltage-04.png",
+      "width": 1440,
+      "height": 3120
+    }
+  ]
+}
