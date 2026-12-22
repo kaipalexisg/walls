@@ -1,5 +1,41 @@
 [
   {
+    "id": "sakura-keep",
+    "title": "Sakura Keep",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/sakura-keep-c2f11a5be43b.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/sakura-keep-thumb-10165ecd2f84.jpg"
+  },
+  {
+    "id": "coral-diver",
+    "title": "Coral Diver",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/coral-diver-d6af9b231126.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/coral-diver-thumb-021006e5c29f.jpg"
+  },
+  {
+    "id": "surf-camper",
+    "title": "Surf Camper",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/surf-camper-8411ff80d185.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/surf-camper-thumb-77507cca2e61.jpg"
+  },
+  {
+    "id": "copper-express",
+    "title": "Copper Express",
+    "author": "Phunktastic Designs",
+    "width": 1440,
+    "height": 3120,
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/copper-express-f7ef989867cc.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/brickform/copper-express-thumb-2eca85e4bc03.jpg"
+  },
+  {
     "id": "turbo-red",
     "title": "Turbo Red",
     "author": "Phunktastic Designs",
