@@ -1,5 +1,32 @@
 [
   {
+    "id": "midnight-fox",
+    "title": "Midnight Fox",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/midnight-fox-0762ebffc7df.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/midnight-fox-thumb-9f062651f24d.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "lantern-hollow",
+    "title": "Lantern Hollow",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/lantern-hollow-23f02f06ccf1.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/lantern-hollow-thumb-d80ea5b237be.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "velvet-voyage",
+    "title": "Velvet Voyage",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/velvet-voyage-d7bc08bc30a2.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pastel-tales/velvet-voyage-thumb-f0f8623975bd.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
     "id": "sage-daisies",
     "title": "Sage Daisies",
     "author": "Phunktastic Designs",
