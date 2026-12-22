@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mint-rewind",
+    "title": "Mint Rewind",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/mint-rewind-3a47a7ab182a.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/mint-rewind-thumb-7e9cdb6e9316.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "peach-stereo",
+    "title": "Peach Stereo",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/peach-stereo-c171d02e4827.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/peach-stereo-thumb-4eab49803739.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "lavender-echo",
+    "title": "Lavender Echo",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/lavender-echo-828872153f0d.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/lavender-echo-thumb-adc34c338499.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "midnight-fm",
+    "title": "Midnight FM",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/midnight-fm-fa442c5d9df3.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/retro-tape/midnight-fm-thumb-0af1e3b547fc.jpg",
+    "width": 1440,
+    "height": 3120
+  }
+]
