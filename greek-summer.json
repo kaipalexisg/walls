@@ -1,5 +1,47 @@
 [
   {
+    "id": "sounion",
+    "title": "Cape Sounion",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/sounion-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/sounion-small.jpg"
+  },
+  {
+    "id": "milos",
+    "title": "Milos Cove",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/milos-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/milos-small.jpg"
+  },
+  {
+    "id": "skopelos",
+    "title": "Skopelos Chapel",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/skopelos-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/skopelos-small.jpg"
+  },
+  {
+    "id": "crete",
+    "title": "Cretan Lighthouse",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/crete-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/crete-small.jpg"
+  },
+  {
+    "id": "rhodes",
+    "title": "Lindos Bay",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/rhodes-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/rhodes-small.jpg"
+  },
+  {
+    "id": "naxos",
+    "title": "Naxos Twilight",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/naxos-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/naxos-small.jpg"
+  },
+  {
     "id": "cycladic-lane",
     "title": "Cycladic Lane",
     "name": "Cycladic Lane",
