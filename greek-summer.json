@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cycladic-lane",
+    "title": "Cycladic Lane",
+    "name": "Cycladic Lane",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/cycladic-lane-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/cycladic-lane-small.jpg"
+  },
+  {
+    "id": "windmills",
+    "title": "Sunset Windmills",
+    "name": "Sunset Windmills",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/windmills-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/windmills-small.jpg"
+  },
+  {
+    "id": "harbour",
+    "title": "Symi Harbour",
+    "name": "Symi Harbour",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/harbour-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/harbour-small.jpg"
+  },
+  {
+    "id": "moonrise",
+    "title": "Aegean Moonrise",
+    "name": "Aegean Moonrise",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/moonrise-portrait.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/greek-summer/moonrise-small.jpg"
+  }
+]
