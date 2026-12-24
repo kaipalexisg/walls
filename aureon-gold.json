@@ -1,38 +1,92 @@
 [
   {
+    "id": "amethyst-wings",
+    "title": "Amethyst Wings",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/amethyst-wings-2381a4c80baf.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/amethyst-wings-thumb-e0f9bff67f02.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "celestial-tide",
+    "title": "Celestial Tide",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/celestial-tide-1c5ecfbae1c3.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/celestial-tide-thumb-65f8cbe6f552.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "eclipse-dragon",
+    "title": "Eclipse Dragon",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/eclipse-dragon-ab74dddab348.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/eclipse-dragon-thumb-67f49532579c.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "emerald-grove",
+    "title": "Emerald Grove",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/emerald-grove-f4925c9e5ed5.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/emerald-grove-thumb-2be273782c37.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "midnight-lion",
+    "title": "Midnight Lion",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-lion-85bf018a78bb.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-lion-thumb-3445c2169667.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
+    "id": "ruby-bloom",
+    "title": "Ruby Bloom",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/ruby-bloom-ca2f68fceea8.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/ruby-bloom-thumb-3e6e980ebbb9.jpg",
+    "width": 1440,
+    "height": 3120
+  },
+  {
     "id": "midnight-arcade",
     "title": "Midnight Arcade",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-arcade-d3fe6907bfaa.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-arcade-thumb-46a5340fd27b.jpg",
-    "width": 899,
-    "height": 1750
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-arcade-56b7a4f7c8d6.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/midnight-arcade-thumb-ae4e28cac46c.jpg",
+    "width": 1440,
+    "height": 3120
   },
   {
     "id": "obsidian-cascade",
     "title": "Obsidian Cascade",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/obsidian-cascade-330af6c84de9.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/obsidian-cascade-thumb-948e0b0a180b.jpg",
-    "width": 875,
-    "height": 1798
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/obsidian-cascade-55cb9ef84690.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/obsidian-cascade-thumb-02d82e975fcb.jpg",
+    "width": 1440,
+    "height": 3120
   },
   {
     "id": "oxblood-phoenix",
     "title": "Oxblood Phoenix",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/oxblood-phoenix-1b26de44d1b5.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/oxblood-phoenix-thumb-162b5983db40.jpg",
-    "width": 899,
-    "height": 1750
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/oxblood-phoenix-02753d945759.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/oxblood-phoenix-thumb-db79dc689450.jpg",
+    "width": 1440,
+    "height": 3120
   },
   {
     "id": "jade-observatory",
     "title": "Jade Observatory",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/jade-observatory-cdcd49face89.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/jade-observatory-thumb-3a0786d52c1d.jpg",
-    "width": 852,
-    "height": 1846
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/jade-observatory-32f03798bd86.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/aureon-gold/jade-observatory-thumb-a47c6bbf0335.jpg",
+    "width": 1440,
+    "height": 3120
   }
 ]
