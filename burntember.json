@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ashwing",
+    "title": "Ashwing",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/ashwing-922ba99fe431.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/ashwing-thumb-19d81af983a8.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "caldera",
+    "title": "Caldera",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/caldera-3cf3e9c8032a.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/caldera-thumb-e23b45737a71.jpg",
+    "width": 887,
+    "height": 1774
+  },
+  {
+    "id": "cinder-wolf",
+    "title": "Cinder Wolf",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/cinder-wolf-620e3ebb342c.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/cinder-wolf-thumb-b9a8cfc79729.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "solar-rift",
+    "title": "Solar Rift",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/solar-rift-4d170235cc6c.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/solar-rift-thumb-8142f7ccd29e.jpg",
+    "width": 841,
+    "height": 1870
+  }
+]
