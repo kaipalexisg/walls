@@ -1,5 +1,23 @@
 [
   {
+    "id": "petrol-wolf",
+    "title": "Petrol Wolf",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/petrol-wolf-fc1e3be10b74.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/petrol-wolf-thumb-09b9e11ee18a.jpg",
+    "width": 851,
+    "height": 1847
+  },
+  {
+    "id": "garnet-phoenix",
+    "title": "Garnet Phoenix",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/garnet-phoenix-cca58f0cd3c0.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/garnet-phoenix-thumb-c361836c1228.jpg",
+    "width": 852,
+    "height": 1846
+  },
+  {
     "id": "tidal-dragon",
     "title": "Tidal Dragon",
     "author": "Phunktastic Designs",
