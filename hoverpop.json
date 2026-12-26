@@ -1,5 +1,50 @@
 [
   {
+    "id": "dusty-blue",
+    "title": "Dusty Blue",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-68fd459f1db1.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-thumb-73d3c22599c9.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "muted-lavender",
+    "title": "Muted Lavender",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-ee8a5cf8cee6.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-thumb-bf9c8eabf1f0.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "sage-green",
+    "title": "Sage Green",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-c035e45681a3.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-thumb-ed6271ab078a.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "warm-taupe",
+    "title": "Warm Taupe",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-4988cfc9cc3b.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-thumb-4bd67d627f44.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "smoky-rose",
+    "title": "Smoky Rose",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-f978e54ea86f.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-thumb-0d90db993951.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
     "id": "cosmic-hop",
     "title": "Cosmic Hop",
     "author": "Phunktastic Designs",
