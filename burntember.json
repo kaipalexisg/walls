@@ -1,5 +1,59 @@
 [
   {
+    "id": "tidal-dragon",
+    "title": "Tidal Dragon",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/tidal-dragon-393d47354165.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/tidal-dragon-thumb-fa4bc6df9bc5.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "velvet-moth",
+    "title": "Velvet Moth",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/velvet-moth-a596403253e3.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/velvet-moth-thumb-eba848db44aa.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "ember-lion",
+    "title": "Ember Lion",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/ember-lion-590c17287a5a.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/ember-lion-thumb-906d057300d3.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "sapphire-owl",
+    "title": "Sapphire Owl",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/sapphire-owl-4408f9f7dc92.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/sapphire-owl-thumb-e5142765b342.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "lava-valley",
+    "title": "Lava Valley",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/lava-valley-a85813ee8e6d.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/lava-valley-thumb-f4ab8c37f359.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "magma-fault",
+    "title": "Magma Fault",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/magma-fault-e215bd5ca4b8.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/burntember/magma-fault-thumb-d08f8d1c4f3c.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
     "id": "ashwing",
     "title": "Ashwing",
     "author": "Phunktastic Designs",
