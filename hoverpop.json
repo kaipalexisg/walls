@@ -1,101 +1,128 @@
 [
   {
+    "id": "graphite-rocket",
+    "title": "Graphite Rocket",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/graphite-rocket-2711ff3c0758.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/graphite-rocket-thumb-53f8fd105fe7.jpg",
+    "width": 1080,
+    "height": 2449
+  },
+  {
+    "id": "cloud-nap",
+    "title": "Cloud Nap",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cloud-nap-270125bd70c2.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cloud-nap-thumb-66ae778977f8.jpg",
+    "width": 1080,
+    "height": 2449
+  },
+  {
+    "id": "slate-pilot",
+    "title": "Slate Pilot",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/slate-pilot-45fc5e04e597.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/slate-pilot-thumb-63acd4582b91.jpg",
+    "width": 1080,
+    "height": 2449
+  },
+  {
     "id": "dusty-blue",
     "title": "Dusty Blue",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-68fd459f1db1.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-thumb-73d3c22599c9.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-a9c32dfdf9bd.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/dusty-blue-thumb-642702034d9d.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "muted-lavender",
     "title": "Muted Lavender",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-ee8a5cf8cee6.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-thumb-bf9c8eabf1f0.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-0e1981c5d52c.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/muted-lavender-thumb-eabb1c80e265.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "sage-green",
     "title": "Sage Green",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-c035e45681a3.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-thumb-ed6271ab078a.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-16b3c6cb013e.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sage-green-thumb-b4c24964c7b1.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "warm-taupe",
     "title": "Warm Taupe",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-4988cfc9cc3b.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-thumb-4bd67d627f44.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-c138cb417cd2.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/warm-taupe-thumb-d2532b85bd82.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "smoky-rose",
     "title": "Smoky Rose",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-f978e54ea86f.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-thumb-0d90db993951.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-83f4ceb6c3c8.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/smoky-rose-thumb-6f053b54e423.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "cosmic-hop",
     "title": "Cosmic Hop",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cosmic-hop-a9a10921b8a5.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cosmic-hop-thumb-ddf991452b87.jpg",
-    "width": 971,
-    "height": 1619
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cosmic-hop-f5b4e60bcdb0.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/cosmic-hop-thumb-8e165adf1115.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "mint-glider",
     "title": "Mint Glider",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/mint-glider-89a01c700417.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/mint-glider-thumb-b5c20983f42e.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/mint-glider-bdd4f8c8d998.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/mint-glider-thumb-16178cbea029.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "lilac-orbit",
     "title": "Lilac Orbit",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/lilac-orbit-ed4143af5fee.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/lilac-orbit-thumb-3f927d2c30e3.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/lilac-orbit-2b0bfa901ec5.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/lilac-orbit-thumb-881aa677cfca.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "sky-scout",
     "title": "Sky Scout",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sky-scout-bd89f70a9588.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sky-scout-thumb-8c3b7bd58d5f.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sky-scout-96f3ac05411c.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/sky-scout-thumb-903678e4d5e5.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "moonlit-fox",
     "title": "Moonlit Fox",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/moonlit-fox-0df375c7d0a3.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/moonlit-fox-thumb-a11be69e2a0b.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/moonlit-fox-ca96070b36ba.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/moonlit-fox-thumb-a461285a8223.jpg",
+    "width": 1080,
+    "height": 2340
   },
   {
     "id": "plum-pilot",
     "title": "Plum Pilot",
     "author": "Phunktastic Designs",
-    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/plum-pilot-e933e3650219.png",
-    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/plum-pilot-thumb-ddbddf247af9.jpg",
-    "width": 841,
-    "height": 1870
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/plum-pilot-eec6bcd2ae9d.jpg",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hoverpop/plum-pilot-thumb-8cc3759f5723.jpg",
+    "width": 1080,
+    "height": 2340
   }
 ]
