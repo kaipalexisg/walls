@@ -1,0 +1,38 @@
+[
+  {
+    "id": "autumn-oak",
+    "title": "Autumn Oak",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/autumn-oak-e59fc00b7e0b.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/autumn-oak-thumb-7d06c90ade2b.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "pine-ridge",
+    "title": "Pine Ridge",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/pine-ridge-e495a32acebc.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/pine-ridge-thumb-c2db1433c4f3.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "old-compass",
+    "title": "Old Compass",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/old-compass-053a028c50b4.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/old-compass-thumb-4174e4b8d4c4.jpg",
+    "width": 841,
+    "height": 1870
+  },
+  {
+    "id": "midnight-crescent",
+    "title": "Midnight Crescent",
+    "author": "Phunktastic Designs",
+    "imageUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/midnight-crescent-ced21e407646.png",
+    "thumbnailUrl": "https://raw.githubusercontent.com/kaipalexisg/walls/main/hideandstitch/midnight-crescent-thumb-1290949943b1.jpg",
+    "width": 841,
+    "height": 1870
+  }
+]
