@@ -58,5 +58,45 @@
     "collections": [
       "Elven Realms"
     ]
+  },
+  {
+    "id": "elvenrealms-amethyst-gate",
+    "name": "Amethyst Gate",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/amethyst-gate-c03224ab30.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/amethyst-gate-c03224ab30-thumb.jpg",
+    "collections": [
+      "Elven Realms"
+    ]
+  },
+  {
+    "id": "elvenrealms-frost-guardian",
+    "name": "Frost Guardian",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/frost-guardian-58e6317832.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/frost-guardian-58e6317832-thumb.jpg",
+    "collections": [
+      "Elven Realms"
+    ]
+  },
+  {
+    "id": "elvenrealms-crystal-voyage",
+    "name": "Crystal Voyage",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/crystal-voyage-5bd3371eb7.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/crystal-voyage-5bd3371eb7-thumb.jpg",
+    "collections": [
+      "Elven Realms"
+    ]
+  },
+  {
+    "id": "elvenrealms-phoenix-rising",
+    "name": "Phoenix Rising",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/phoenix-rising-9a8c3b39d1.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/elvenrealms/phoenix-rising-9a8c3b39d1-thumb.jpg",
+    "collections": [
+      "Elven Realms"
+    ]
   }
 ]
