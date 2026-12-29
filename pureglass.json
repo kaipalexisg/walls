@@ -1,5 +1,45 @@
 [
   {
+    "id": "pureglass-prism-silk",
+    "name": "Prism Silk",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/prism-silk-6d86461195.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/prism-silk-6d86461195-thumb.jpg",
+    "collections": [
+      "Pure Glass"
+    ]
+  },
+  {
+    "id": "pureglass-coral-tide",
+    "name": "Coral Tide",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/coral-tide-69a2d9cb46.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/coral-tide-69a2d9cb46-thumb.jpg",
+    "collections": [
+      "Pure Glass"
+    ]
+  },
+  {
+    "id": "pureglass-aurora-lake",
+    "name": "Aurora Lake",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/aurora-lake-0d3b316068.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/aurora-lake-0d3b316068-thumb.jpg",
+    "collections": [
+      "Pure Glass"
+    ]
+  },
+  {
+    "id": "pureglass-ruby-bloom",
+    "name": "Ruby Bloom",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/ruby-bloom-b10be20559.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/pureglass/ruby-bloom-b10be20559-thumb.jpg",
+    "collections": [
+      "Pure Glass"
+    ]
+  },
+  {
     "id": "pureglass-crystal-flight",
     "name": "Crystal Flight",
     "author": "Phunktastic Designs",
