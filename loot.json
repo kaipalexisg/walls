@@ -38,5 +38,65 @@
     "collections": [
       "Loot"
     ]
+  },
+  {
+    "id": "loot-sapphire-key",
+    "name": "Sapphire Key",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/sapphire-key-67328614e6.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/sapphire-key-67328614e6-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-lunar-elixir",
+    "name": "Lunar Elixir",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/lunar-elixir-0699ccdb87.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/lunar-elixir-0699ccdb87-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-moss-cottage",
+    "name": "Moss Cottage",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/moss-cottage-9a62253630.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/moss-cottage-9a62253630-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-scarlet-airship",
+    "name": "Scarlet Airship",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/scarlet-airship-0aff2d38b9.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/scarlet-airship-0aff2d38b9-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-emerald-blade",
+    "name": "Emerald Blade",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/emerald-blade-b3fcaad8e8.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/emerald-blade-b3fcaad8e8-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-star-keeper",
+    "name": "Star Keeper",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/star-keeper-2c228f46bf.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/star-keeper-2c228f46bf-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
   }
 ]
