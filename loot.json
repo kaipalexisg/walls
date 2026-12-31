@@ -1,0 +1,42 @@
+[
+  {
+    "id": "loot-ruby-keeper",
+    "name": "Ruby Keeper",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/ruby-keeper-23e8e245b3.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/ruby-keeper-23e8e245b3-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-sky-kingdom",
+    "name": "Sky Kingdom",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/sky-kingdom-a3dd8ad6c3.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/sky-kingdom-a3dd8ad6c3-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-moonlit-voyage",
+    "name": "Moonlit Voyage",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/moonlit-voyage-d866c4b35a.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/moonlit-voyage-d866c4b35a-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  },
+  {
+    "id": "loot-crystal-spell",
+    "name": "Crystal Spell",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/crystal-spell-070d6966ef.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/loot/crystal-spell-070d6966ef-thumb.jpg",
+    "collections": [
+      "Loot"
+    ]
+  }
+]
