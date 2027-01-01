@@ -3,8 +3,8 @@
     "id": "rivet-biplane",
     "name": "Biplane",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-ee6fb0a756.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-ee6fb0a756-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-61edc8b66e.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-61edc8b66e-thumb.jpg",
     "collections": [
       "Rivet"
     ]
@@ -13,8 +13,8 @@
     "id": "rivet-beetle",
     "name": "Beetle",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-ba2982e12d.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-ba2982e12d-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-1b035a1f64.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-1b035a1f64-thumb.jpg",
     "collections": [
       "Rivet"
     ]
@@ -23,8 +23,38 @@
     "id": "rivet-rocket",
     "name": "Rocket",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-3f4d01dc0d.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-3f4d01dc0d-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-7c01c31c59.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-7c01c31c59-thumb.jpg",
+    "collections": [
+      "Rivet"
+    ]
+  },
+  {
+    "id": "rivet-roadster",
+    "name": "Roadster",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/roadster-6bf1c5e257.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/roadster-6bf1c5e257-thumb.jpg",
+    "collections": [
+      "Rivet"
+    ]
+  },
+  {
+    "id": "rivet-deep-dive",
+    "name": "Deep Dive",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/deep-dive-07c8e3dba8.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/deep-dive-07c8e3dba8-thumb.jpg",
+    "collections": [
+      "Rivet"
+    ]
+  },
+  {
+    "id": "rivet-sky-voyager",
+    "name": "Sky Voyager",
+    "author": "Phunktastic Designs",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/sky-voyager-0e4d91bad7.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/sky-voyager-0e4d91bad7-thumb.jpg",
     "collections": [
       "Rivet"
     ]
