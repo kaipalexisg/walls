@@ -1,60 +1,30 @@
 [
   {
-    "id": "rivet-smoked-suede",
-    "name": "Smoked Suede",
+    "id": "rivet-airship",
+    "name": "Airship",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/smoked-suede-4f22b0c92c.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/smoked-suede-4f22b0c92c-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/airship-75fd2b6b41.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/airship-75fd2b6b41-thumb.jpg",
     "collections": [
       "Rivet"
     ]
   },
   {
-    "id": "rivet-clockmaker",
-    "name": "Clockmaker",
+    "id": "rivet-dragonfly",
+    "name": "Dragonfly",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/clockmaker-6f8e03d00a.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/clockmaker-6f8e03d00a-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/dragonfly-b640c1e3f3.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/dragonfly-b640c1e3f3-thumb.jpg",
     "collections": [
       "Rivet"
     ]
   },
   {
-    "id": "rivet-walnut-dusk",
-    "name": "Walnut Dusk",
+    "id": "rivet-observatory",
+    "name": "Observatory",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/walnut-dusk-45983573d9.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/walnut-dusk-45983573d9-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-verdigris",
-    "name": "Verdigris",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/verdigris-92cd6779d1.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/verdigris-92cd6779d1-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-workshop-light",
-    "name": "Workshop Light",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/workshop-light-12b504a55b.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/workshop-light-12b504a55b-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-copper-atlas",
-    "name": "Copper Atlas",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/copper-atlas-7e496d772c.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/copper-atlas-7e496d772c-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/observatory-997aa3e710.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/observatory-997aa3e710-thumb.jpg",
     "collections": [
       "Rivet"
     ]
