@@ -1,70 +1,30 @@
 [
   {
-    "id": "rivet-airship",
-    "name": "Airship",
+    "id": "rivet-biplane",
+    "name": "Biplane",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/airship-75fd2b6b41.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/airship-75fd2b6b41-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-ee6fb0a756.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/biplane-ee6fb0a756-thumb.jpg",
     "collections": [
       "Rivet"
     ]
   },
   {
-    "id": "rivet-dragonfly",
-    "name": "Dragonfly",
+    "id": "rivet-beetle",
+    "name": "Beetle",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/dragonfly-b640c1e3f3.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/dragonfly-b640c1e3f3-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-ba2982e12d.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/beetle-ba2982e12d-thumb.jpg",
     "collections": [
       "Rivet"
     ]
   },
   {
-    "id": "rivet-observatory",
-    "name": "Observatory",
+    "id": "rivet-rocket",
+    "name": "Rocket",
     "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/observatory-997aa3e710.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/observatory-997aa3e710-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-copper-sparrow",
-    "name": "Copper Sparrow",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/copper-sparrow-f560d2a295.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/copper-sparrow-f560d2a295-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-deep-diver",
-    "name": "Deep Diver",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/deep-diver-fdd3a225bc.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/deep-diver-fdd3a225bc-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-radio-hour",
-    "name": "Radio Hour",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/radio-hour-45da84b514.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/radio-hour-45da84b514-thumb.jpg",
-    "collections": [
-      "Rivet"
-    ]
-  },
-  {
-    "id": "rivet-silver-skies",
-    "name": "Silver Skies",
-    "author": "Phunktastic Designs",
-    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/silver-skies-53c31667a4.jpg",
-    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/silver-skies-53c31667a4-thumb.jpg",
+    "url": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-3f4d01dc0d.jpg",
+    "thumbnail": "https://raw.githubusercontent.com/kaipalexisg/walls/main/rivet/rocket-3f4d01dc0d-thumb.jpg",
     "collections": [
       "Rivet"
     ]
